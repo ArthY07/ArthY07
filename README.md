@@ -1,4 +1,4 @@
-# Hi, I'm Arthur Feschet! 
+# I'm Arthur Feschet! 
 
 ### Aspiring Data Scientist | MIASHS Student
 *Mathematics & Computer Science Applied to Social Sciences*
