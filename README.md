@@ -33,5 +33,5 @@ I am a passionate student focused on the intersection of **Applied Mathematics**
 ---
 
 ### Let's Connect!
-- **LinkedIn**: [Arthur Feschet](https://linkedin.com/in/arthur-feschet) 
+- **LinkedIn**: [Arthur Feschet](https://linkedin.com/in/arthur-feschet-) 
 - **Email**: arthur.feschet07@gmail.com
