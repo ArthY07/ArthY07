@@ -1,11 +1,3 @@
-# I'm Arthur Feschet! 
-
-### Aspiring Data Scientist | MIASHS Student
-*Mathematics & Computer Science Applied to Social Sciences*
-
-I am a passionate student focused on the intersection of **Applied Mathematics**, **Data Analysis**, and **Machine Learning**. I am currently dedicated to solving complex problems using Python, R, and SQL.
----
-
 ###  Tech Stack
 
 **Data Science & Analytics**
